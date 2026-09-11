@@ -1,0 +1,37 @@
+<b>Enhanced Tank Sight</b>
+
+This is an universal tank sight meant to replace the unpractical and obscuring default sight grid. After a few months of testing and upgrading I've came up with this design. It was created with the main goal of giving maximum visibility while having practical features for every situation.
+
+<b>Main features:</b>
+- Distinct aiming point for quicker target lineup,
+- Thickened horizontal line endings for center recognition during intense action and closeup shooting,
+- Range indicators located close to the center increasing transparency,
+- Toggleable green illumination perfect for dark locations / use with NVD or thermals.
+
+__________________________________________________
+
+
+<b>Available variants:</b>
+- Basic (Black/Green) - suited for most types of shells <i>[screens 1-3]</i>
+- High Velocity (Black/Green) - adapted for APFSDS <i>[screen 4]</i>
+- Basic w/ default coloring (Black/Light red)
+- High Velocity w/ default coloring (Black/Light red)
+
+<ul>
+  <li>Check <i>readme.txt</i> for custom colors.</li>
+</ul>
+
+__________________________________________________
+
+<b>Installation:</b><ol>  <li>Open your game files folder</li>
+  <li>Navigate to <i>UserSights > all_tanks</i> (Create them if you don't have them)</li>
+  <li>Put the .blk files from the downloaded ZIP directly into the <i>all_tanks</i> folder</li>
+  <li>Use the "Reload custom sights" keybind while in a round/test drive (Alt+F9 by default)</li>
+  <li>Go to <i>Options > Common Battle Settings > Use alternative sight grid</i> and select the sight</li>
+</ol>
+
+__________________________________________________
+
+Feel free to leave your feedback in the comments!
+
+#all_tanks #alltanks #tank #tanks #universal #general #common #ww2 #coldwar #modern #modernwar #late #better #enhanced #upgrade #upgraded #improved #modernized #modified #default #visibility #transparent #clean #simple #highvisibility #apfsds #apds #heatfs #gunsight #sight #sights #crosshair #reticle #fictional #usa #germany #ussr #russia #great_britain #japan #china #italy #france #sweden #israel
