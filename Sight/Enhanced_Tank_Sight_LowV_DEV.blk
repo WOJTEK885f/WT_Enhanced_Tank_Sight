@@ -1,0 +1,176 @@
+matchExpClass {
+exp_tank:b = yes
+exp_heavy_tank:b = yes
+exp_tank_destroyer:b = yes
+exp_SPAA:b = yes
+}
+
+rangefinderProgressBarColor1:c=0, 0, 0, 85
+rangefinderProgressBarColor2:c=255, 255, 255, 85
+rangefinderTextScale:r=0.63
+rangefinderVerticalOffset:r=-1
+rangefinderHorizontalOffset:r=162
+detectAllyTextScale:r=0.63
+detectAllyOffset:p2=4, 0.05
+fontSizeMult:r=0.63
+lineSizeMult:r=1
+drawCentralLineVert:b=no
+drawCentralLineHorz:b=no
+drawSightMask:b=yes
+crosshairDistHorSizeMain:p2=0, 0
+crosshairDistHorSizeAdditional:p2=0.0075, 0.00375
+distancePos:p2 = 0.0075, 0
+applyCorrectionToGun:b=yes
+drawDistanceCorrection:b=yes
+distanceCorrectionPos:p2=-0.225, 0
+crosshairColor:c=0, 0, 0, 255
+crosshairLightColor:c=0, 255, 0, 255
+
+crosshair_distances{
+    distance {distance:p3=200,0,0;}
+    distance {distance:p3=400,4,0; textPos:p2=0.030,0;}
+    distance {distance:p3=600,0,0;}
+    distance {distance:p3=800,8,0; textPos:p2=-0.0015,0;}
+    distance {distance:p3=1000,0,0;}
+    distance {distance:p3=1200,12,0; textPos:p2=0.036,0;}
+    distance {distance:p3=1400,0,0;}
+    distance {distance:p3=1600,16,0; textPos:p2=-0.0015,0;}
+    distance {distance:p3=1800,0,0;}
+    distance {distance:p3=2000,20,0; textPos:p2=0.036,0;}
+    distance {distance:p3=2200,0,0;}
+    distance {distance:p3=2400,24,0; textPos:p2=-0.0015,0;}
+    distance {distance:p3=2600,0,0;}
+    distance {distance:p3=2800,28,0; textPos:p2=0.036,0;}
+    distance {distance:p3=3000,0,0;}
+    distance {distance:p3=3200,32,0; textPos:p2=-0.0015,0;}
+    distance {distance:p3=3400,0,0;}
+	distance {distance:p3=3600,36,0; textPos:p2=0.036,0;}
+    distance {distance:p3=3800,0,0;}
+	distance {distance:p3=4000,40,0; textPos:p2=-0.0015,0;}
+}
+
+crosshair_hor_ranges{}
+
+drawLines{
+
+// Linia środkowa
+  line {line:p4 = 0, 0, 0, 300; thousandth:b = true; move:b=yes;}
+
+// Siatka celownicza Trójkątna
+  line {line:p4=0, 0, 0.2, 0.2;thousandth:b = true; move:b=yes;}
+  line {line:p4=0, 0, -0.2, 0.2;thousandth:b = true; move:b=yes;}
+  line {line:p4=0, 0, 1.5, 1.5;thousandth:b = true; move:b=no;}
+  line {line:p4=0, 0, -1.5, 1.5;thousandth:b = true; move:b=no;}
+
+// Siatka Celownicza T
+//  line {line:p4=-1, 0, 1, 0;thousandth:b = true; move:b=yes;}
+  
+// Siatka Celownicza V
+//  line {line:p4=0, 0, 1, 0.5;thousandth:b = true; move:b=yes;}
+//  line {line:p4=0, 0, -1, 0.5;thousandth:b = true; move:b=yes;}
+//  line {line:p4=0, 0.2, 1, 0.7;thousandth:b = true; move:b=yes;}
+//  line {line:p4=-0, 0.2, -1, 0.7;thousandth:b = true; move:b=yes;}
+//  line {line:p4=0, 0, 1, 0.5;thousandth:b = true; move:b=no;}
+//  line {line:p4=0, 0, -1, 0.5;thousandth:b = true; move:b=no;}
+  
+// Siatka Celownicza Duże V
+//  line {line:p4=0, 0, 1.25, 2;thousandth:b = true; move:b=yes;}
+//	line {line:p4=0, 0, -1.25, 2;thousandth:b = true; move:b=yes;}
+//  line {line:p4=0, 0, 2.5, 4;thousandth:b = true; move:b=no;}
+//  line {line:p4=0, 0, -2.5, 4;thousandth:b = true; move:b=no;}
+
+
+// Krótkie prawa strona
+//  line {line:p4=2, 0, 2, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=6, 0, 6, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=10, 0, 10, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=14, 0, 14, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=18, 0, 18, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=22, 0, 22, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=26, 0, 26, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=30, 0, 30, 0.75;thousandth:b = true; move:b=no;}
+
+// Krótkie lewa strona
+//  line {line:p4=-2, 0, -2, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=-6, 0, -6, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=-10, 0, -10, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=-14, 0, -14, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=-18, 0, -18, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=-22, 0, -22, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=-26, 0, -26, 0.75;thousandth:b = true; move:b=no;}
+//  line {line:p4=-30, 0, -30, 0.75;thousandth:b = true; move:b=no;}
+
+// Długie prawa strona
+//  line {line:p4=4, 0, 4, 1.5;thousandth:b = true; move:b=no;}
+//  line {line:p4=12, 0, 12, 1.5;thousandth:b = true; move:b=no;}
+//  line {line:p4=20, 0, 20, 1.5;thousandth:b = true; move:b=no;}
+//  line {line:p4=28, 0, 28, 1.5;thousandth:b = true; move:b=no;}
+
+// Długie lewa strona
+//  line {line:p4=-4, 0, -4, 1.5;thousandth:b = true; move:b=no;}
+//  line {line:p4=-12, 0, -12, 1.5;thousandth:b = true; move:b=no;}
+//  line {line:p4=-20, 0, -20, 1.5;thousandth:b = true; move:b=no;}
+//  line {line:p4=-28, 0, -28, 1.5;thousandth:b = true; move:b=no;}
+
+// Trójkątne prawa strona
+//  line {line:p4=8, 0, 7.3, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=8, 0, 8.7, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=16, 0, 15.3, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=16, 0, 16.7, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=24, 0, 23.3, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=24, 0, 24.7, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=32, 0, 31.3, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=32, 0, 32.7, 2.25;thousandth:b = true; move:b=no;}
+
+// Trójkątne lewa strona
+//  line {line:p4=-8, 0, -7.3, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=-8, 0, -8.7, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=-16, 0, -15.3, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=-16, 0, -16.7, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=-24, 0, -23.3, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=-24, 0, -24.7, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=-32, 0, -31.3, 2.25;thousandth:b = true; move:b=no;}
+//  line {line:p4=-32, 0, -32.7, 2.25;thousandth:b = true; move:b=no;}
+  
+// L-ka prawa strona
+//  line {line:p4=36, 0, 36, 3;thousandth:b = true; move:b=no;}
+//  line {line:p4=36, 0, 300, 0;thousandth:b = true; move:b=no;}
+
+// L-ka lewa strona
+//  line {line:p4=-36, 0, -36, 3;thousandth:b = true; move:b=no;}
+//  line {line:p4=-36, 0, -300, 0;thousandth:b = true; move:b=no;}
+
+// Linia pozioma
+  line {line:p4=-7.075, 0, -999, 0;thousandth:b = true; move:b=no;}
+  line {line:p4=999, 0, 7.075, 0;thousandth:b = true; move:b=no;}
+}
+
+drawQuads{
+
+// Lewy
+  quad{
+    bl:p2 = -17, 0.4;
+    tl:p2 = -17, -0.075;
+    br:p2 = -7, 0.4;
+    tr:p2 = -7, -0.075;
+	thousandth:b = true;
+  }
+
+// Prawy
+  quad{
+    bl:p2 = 17, 0.4;
+    tl:p2 = 17, -0.075;
+    br:p2 = 7, 0.4;
+    tr:p2 = 7, -0.075;
+	thousandth:b = true;
+  }
+
+// Środkowy
+//  quad{
+//    bl:p2 = -0.003, 0.003;
+//    tl:p2 = 0, 0;
+//    br:p2 = 0.003, 0.003;
+//    tr:p2 = 0, 0;
+//    thousandth:b = true;
+//  }
+}

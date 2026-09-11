@@ -1,0 +1,111 @@
+matchExpClass {
+exp_tank:b = yes
+exp_heavy_tank:b = yes
+exp_tank_destroyer:b = yes
+exp_SPAA:b = yes
+}
+
+rangefinderProgressBarColor1:c=0, 0, 0, 85
+rangefinderProgressBarColor2:c=255, 255, 255, 85
+rangefinderTextScale:r=0.63
+rangefinderVerticalOffset:r=-1
+rangefinderHorizontalOffset:r=162
+detectAllyTextScale:r=0.63
+detectAllyOffset:p2=4, 0.05
+fontSizeMult:r=0.63
+lineSizeMult:r=1.4
+drawCentralLineVert:b=no
+drawCentralLineHorz:b=no
+drawSightMask:b=yes
+crosshairDistHorSizeMain:p2=0, 0
+crosshairDistHorSizeAdditional:p2=0.0075, 0.00375
+distancePos:p2 = 0.0075, 0
+applyCorrectionToGun:b=yes
+drawDistanceCorrection:b=yes
+distanceCorrectionPos:p2=-0.225, 0
+crosshair_distances{
+    distance {distance:p3=200,0,0;}
+    distance {distance:p3=400,4,0; textPos:p2=0.028,0;}
+    distance {distance:p3=600,0,0;}
+    distance {distance:p3=800,8,0;}
+    distance {distance:p3=1000,0,0;}
+    distance {distance:p3=1200,12,0; textPos:p2=0.036,0;}
+    distance {distance:p3=1400,0,0;}
+    distance {distance:p3=1600,16,0;}
+    distance {distance:p3=1800,0,0;}
+    distance {distance:p3=2000,20,0; textPos:p2=0.036,0;}
+    distance {distance:p3=2200,0,0;}
+    distance {distance:p3=2400,24,0;}
+    distance {distance:p3=2600,0,0;}
+    distance {distance:p3=2800,28,0; textPos:p2=0.036,0;}
+    distance {distance:p3=3000,0,0;}
+    distance {distance:p3=3200,32,0;}
+    distance {distance:p3=3400,0,0;}
+	distance {distance:p3=3600,36,0; textPos:p2=0.036,0;}
+    distance {distance:p3=3800,0,0;}
+	distance {distance:p3=4000,40,0;}
+	distance {distance:p3=4200,0,0;}
+    distance {distance:p3=4400,44,0; textPos:p2=0.036,0;}
+	distance {distance:p3=4600,0,0;}
+	distance {distance:p3=4800,48,0;}
+    distance {distance:p3=5000,0,0;}
+	distance {distance:p3=5200,52,0; textPos:p2=0.036,0;}
+	distance {distance:p3=5400,0,0;}
+    distance {distance:p3=5600,56,0;}
+	distance {distance:p3=5800,0,0;}
+	distance {distance:p3=6000,60,0; textPos:p2=0.036,0;}}
+crosshair_hor_ranges{}
+drawLines{
+  line {line:p4 = 0, 0, 0, 300; thousandth:b = true; move:b=yes;}
+  line {line:p4=0, 0, 1.25, 2;thousandth:b = true; move:b=yes;}
+  line {line:p4=0, 0, -1.25, 2;thousandth:b = true; move:b=yes;}
+  line {line:p4=0, 0, 2.5, 4;thousandth:b = true; move:b=no;}
+  line {line:p4=0, 0, -2.5, 4;thousandth:b = true; move:b=no;}
+  line {line:p4=0, -0.2, 2.5, 3.8;thousandth:b = true; move:b=no;}
+  line {line:p4=0, -0.2, -2.5, 3.8;thousandth:b = true; move:b=no;}
+  line {line:p4=-2.5, 3.8, -2.5, 4;thousandth:b = true; move:b=no;}
+  line {line:p4=2.5, 3.8, 2.5, 4;thousandth:b = true; move:b=no;}
+  line {line:p4=2, 0, 2, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=6, 0, 6, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=10, 0, 10, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=14, 0, 14, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=18, 0, 18, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=22, 0, 22, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=26, 0, 26, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=30, 0, 30, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=-2, 0, -2, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=-6, 0, -6, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=-10, 0, -10, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=-14, 0, -14, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=-18, 0, -18, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=-22, 0, -22, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=-26, 0, -26, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=-30, 0, -30, 0.75;thousandth:b = true; move:b=no;}
+  line {line:p4=4, 0, 4, 1.5;thousandth:b = true; move:b=no;}
+  line {line:p4=12, 0, 12, 1.5;thousandth:b = true; move:b=no;}
+  line {line:p4=20, 0, 20, 1.5;thousandth:b = true; move:b=no;}
+  line {line:p4=28, 0, 28, 1.5;thousandth:b = true; move:b=no;}
+  line {line:p4=-4, 0, -4, 1.5;thousandth:b = true; move:b=no;}
+  line {line:p4=-12, 0, -12, 1.5;thousandth:b = true; move:b=no;}
+  line {line:p4=-20, 0, -20, 1.5;thousandth:b = true; move:b=no;}
+  line {line:p4=-28, 0, -28, 1.5;thousandth:b = true; move:b=no;}
+  line {line:p4=8, 0, 7.3, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=8, 0, 8.7, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=16, 0, 15.3, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=16, 0, 16.7, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=24, 0, 23.3, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=24, 0, 24.7, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=32, 0, 31.3, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=32, 0, 32.7, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=-8, 0, -7.3, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=-8, 0, -8.7, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=-16, 0, -15.3, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=-16, 0, -16.7, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=-24, 0, -23.3, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=-24, 0, -24.7, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=-32, 0, -31.3, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=-32, 0, -32.7, 2.25;thousandth:b = true; move:b=no;}
+  line {line:p4=36, 0, 36, 3;thousandth:b = true; move:b=no;}
+  line {line:p4=36, 0, 300, 0;thousandth:b = true; move:b=no;}
+  line {line:p4=-36, 0, -36, 3;thousandth:b = true; move:b=no;}
+  line {line:p4=-36, 0, -300, 0;thousandth:b = true; move:b=no;}}
